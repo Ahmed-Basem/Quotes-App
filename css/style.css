@@ -1,0 +1,32 @@
+h1{
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+p{
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.my-btn{
+  background-color: #0000ff;
+  border-radius: 0;
+  padding: 25px 85px;
+  border-bottom: 2px black solid;
+  border-right: 2px black solid;
+  border-top: 2px #545454 solid;
+  border-left: 2px #545454 solid; 
+}
+
+.my-btn:hover{
+  background-color: #008000 !important; 
+  border-radius: 0;
+  padding: 25px 85px;
+  border-bottom: 2px black solid;
+  border-right: 2px black solid;
+  border-top: 2px #545454 solid;
+  border-left: 2px #545454 solid; 
+  transition: 0.001s ease-in-out;
+}
+
+span{
+  font-size: 13px;
+}
